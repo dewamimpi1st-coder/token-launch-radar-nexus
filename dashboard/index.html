@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexus Radar — pre-token protocols ranked by implied launch value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">◆</span><div><h1>Nexus Radar</h1><p class="sub">Which pre-token protocol is worth farming next — and what to do about it</p></div></div>
+  <div class="meta" id="meta"></div>
+</header>
+<section class="kpis" id="kpis" aria-label="Radar totals"></section>
+<nav class="tabs" id="tabs" aria-label="Views">
+  <button data-tab="board" class="on">Board</button>
+  <button data-tab="alpha">Alpha</button>
+  <button data-tab="comps">Comps</button>
+  <button data-tab="method">Method</button>
+</nav>
+<main>
+  <section id="view-board" class="view">
+    <div class="toolbar" id="toolbar"></div>
+    <div class="count" id="count"></div>
+    <div class="tablewrap"><table id="board"><thead></thead><tbody></tbody></table></div>
+    <div id="detail"></div>
+  </section>
+  <section id="view-alpha" class="view" hidden>
+    <div id="alpha"></div>
+  </section>
+  <section id="view-comps" class="view" hidden>
+    <div id="comps"></div>
+  </section>
+  <section id="view-method" class="view" hidden>
+    <div id="method"></div>
+  </section>
+</main>
+<footer><p id="foot"></p></footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
